@@ -6,9 +6,16 @@ Gate (program/v1): write one UTF-8 text to /output/entry.txt, 1-160 chars.
 
 import os
 
-# Final line (82 chars; 83 with trailing newline). Kritik Gemini memotong
-# beat pengisi lambat dari draf awal agar punchline relasionalnya langsung kena.
-ENTRY = "I put the rent in at the top; now I'm paying my landlord in character development."
+# Final line (111 chars; 112 with trailing newline). Bacaan rival sesi akhir
+# 19 Des 01:30 WIB: rival terkuat lufiaq/ariaeren (cope teknikal spesifik);
+# kritik Gemini: punchline lama "character development" trope generik.
+# Penantang menggabung stake bernama (rent) dengan punchline relasional
+# instan istri/"for poorer" dari Gemini, melawan beat klise rival
+# "long-term investor" dan cope teknikal generik di lapangan akhir.
+ENTRY = (
+    "I put the rent in at the top; now I'm stress-testing my wife's "
+    "commitment to the 'for poorer' part of our vows."
+)
 
 OUTPUT_PATH = "/output/entry.txt"
 MIN_CHARS = 1
